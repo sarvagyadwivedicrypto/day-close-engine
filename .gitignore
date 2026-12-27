@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+*.db-*
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+# Client documents and exports must never be committed
+*.pdf
+*.xlsx
+*.csv
+*.egg-info/
+.claude/

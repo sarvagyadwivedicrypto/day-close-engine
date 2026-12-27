@@ -1,0 +1,3 @@
+{"name": "Day-Close", "short_name": "Day-Close", "start_url": "/", "display": "standalone",
+ "background_color": "#eff4f3", "theme_color": "#10312f",
+ "icons": [{"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml"}]}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dayclose"
+version = "0.1.0"
+description = "Day-close reconciliation and accountability engine for a farm-to-doorstep dairy"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "sqlalchemy>=2.0.30",
+  "alembic>=1.13",
+  "psycopg[binary]>=3.2",
+  "pydantic>=2.8",
+  "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "hypothesis>=6.100", "httpx>=0.27", "ruff>=0.6"]
+demo = ["playwright>=1.45", "imageio-ffmpeg>=0.5"]
+
+[tool.setuptools]
+packages = ["dayclose"]
+
+[tool.setuptools.package-data]
+dayclose = ["static/*", "migrations/*", "migrations/versions/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"tools/*" = ["S", "E501"]
