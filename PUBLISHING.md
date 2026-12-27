@@ -16,3 +16,6 @@ The repository is complete, but it stays private until every box is ticked.
       `git log --all --stat` and a secret scan.
 - [ ] CI is green on `main`.
 - [ ] Then: **Settings → General → Danger Zone → Change visibility**.
+- [ ] After publishing, open the README while signed out and check that the video plays. If it does
+      not, edit the README on GitHub, drop `docs/video/day-close-demo.mp4` in again, and replace the
+      old link.

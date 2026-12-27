@@ -11,11 +11,16 @@ It was designed around the daily operation of Paavni Organic Farms, a farm-to-do
 one plant and two hubs. It is a working prototype that runs beside their ERP and does not replace
 it. All data in it is made up.
 
-[![Day board with one unexplained bottle](docs/images/board-open.png)](docs/video/day-close-demo.mp4)
+## Watch the demo
 
-**[Watch the narrated demo](docs/video/day-close-demo.mp4)**
-([captions](docs/video/day-close-demo.vtt)). It walks through one whole day in
-about three minutes.
+One whole day in about three minutes, with narration:
+
+https://github.com/user-attachments/assets/506fbb83-18b2-43ff-b2cf-f9f15d97902d
+
+If the player does not show, [download the video](docs/video/day-close-demo.mp4?raw=true).
+[Captions](docs/video/day-close-demo.vtt) are included.
+
+![Day board with one unexplained bottle](docs/images/board-open.png)
 
 ## What it does
 
