@@ -14,7 +14,8 @@ it. All data in it is made up.
 [![Day board with one unexplained bottle](docs/images/board-open.png)](docs/video/day-close-demo.mp4)
 
 **[Watch the narrated demo](docs/video/day-close-demo.mp4)**
-([captions](docs/video/day-close-demo.vtt)). It walks through one whole day.
+([captions](docs/video/day-close-demo.vtt)). It walks through one whole day in
+about three minutes.
 
 ## What it does
 
