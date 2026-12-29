@@ -109,7 +109,6 @@ browser walk-through and the Docker setup.
 - [Assumptions and open questions](docs/assumptions.md): what the business still has to confirm, what
   is not built, and what real use needs
 - [Security](SECURITY.md)
-- [Before this goes public](PUBLISHING.md)
 
 ## Status
 
